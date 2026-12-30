@@ -12,8 +12,4 @@
 - No rental can pay to rank higher. [How we rank](https://twiro.app/how-we-rank)
 - Not every rental is listed yet. If you run one, see [Twiro for rentals](https://twiro.app/for-rentals).
 
-## Projects
-
-- [twiro-search](https://github.com/twiro-app/twiro-search): search Twiro from your terminal
-
 This is Twiro's official GitHub account.

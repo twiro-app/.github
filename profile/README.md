@@ -12,4 +12,8 @@
 - No rental can pay to rank higher. [How we rank](https://twiro.app/how-we-rank)
 - Not every rental is listed yet. If you run one, see [Twiro for rentals](https://twiro.app/for-rentals).
 
+## Projects
+
+- [Mallorca climb calculator](https://twiro-app.github.io/mallorca-climbs/): climb times, and the gears to ask the rental for
+
 This is Twiro's official GitHub account.
